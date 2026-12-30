@@ -20,5 +20,5 @@ template=template.replace('img:4','data:image/png;base64,'+base64.b64encode(Path
 for key in ["session","ring"]:
  data=base64.b64encode(Path("assets/"+key+".mp3").read_bytes()).decode()
  template=template.replace("%AUDIO_"+key+"%",data)
-Path('dist/提一提-2.1-来电体验版.html').write_text(template)
+Path('dist/肛铁侠-2.1-来电体验版.html').write_text(template)
 Path('work/check.js').write_text(s)

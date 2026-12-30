@@ -1,4 +1,4 @@
-# 肛铁侠来电版 · 提一提 2.1
+# 肛铁侠 2.1 · 来电版
 
 [English](README.en.md) · [在线体验](https://lyq10086.github.io/gangtiexia-call/) · [Windows 下载](https://github.com/LYQ10086/gangtiexia-call/releases)
 
@@ -11,7 +11,7 @@
 ## 下载与使用
 
 1. 在 [Releases](https://github.com/LYQ10086/gangtiexia-call/releases) 下载 Windows x64 压缩包。
-2. 如果旧版正在运行，从系统托盘退出旧版。解压后双击 `TiYiTi.exe`。
+2. 如果旧版正在运行，从系统托盘退出旧版。解压后双击 `GangTieXia.exe`。
 3. 点「设置来电时间」选择指定时间或间隔提醒。时长可精确到秒。
 4. 点「模拟来电」体验接听后的动作和节奏。
 

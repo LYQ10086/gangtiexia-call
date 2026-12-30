@@ -31,4 +31,4 @@ for kind,n,file in items:res+=f'entry{kind}:\n.rva data{kind}\n.long {P(file).st
 for kind,n,file in items:res+=f'.balign 4\ndata{kind}:\n.incbin "{file}"\n'
 P('work/assets.s').write_text(res)
 run(sys.executable,'buildobj.py','work/assets.s','work/assets.obj')
-run('ld','-mi386pep','-s','-e','entry','--subsystem','windows:6.0','--dynamicbase','--nxcompat','--no-insert-timestamp','--stack','2097152,65536','-o','dist/TiYiTi.exe','work/w.obj','work/assets.obj',*libs)
+run('ld','-mi386pep','-s','-e','entry','--subsystem','windows:6.0','--dynamicbase','--nxcompat','--no-insert-timestamp','--stack','2097152,65536','-o','dist/GangTieXia.exe','work/w.obj','work/assets.obj',*libs)

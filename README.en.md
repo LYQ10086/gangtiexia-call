@@ -1,4 +1,4 @@
-# GangTieXia Call · TiYiTi 2.1
+# GangTieXia 2.1 · Call Edition
 
 [中文](README.md) · [Online demo](https://lyq10086.github.io/gangtiexia-call/) · [Windows downloads](https://github.com/LYQ10086/gangtiexia-call/releases)
 
@@ -8,7 +8,7 @@ A playful desktop reminder for pelvic floor exercise. Schedule a simulated incom
 
 ## Getting started
 
-Download the Windows x64 ZIP from [Releases](https://github.com/LYQ10086/gangtiexia-call/releases), exit any older version from the system tray, extract the archive, and launch `TiYiTi.exe`. Configure reminder times or try a simulated call.
+Download the Windows x64 ZIP from [Releases](https://github.com/LYQ10086/gangtiexia-call/releases), exit any older version from the system tray, extract the archive, and launch `GangTieXia.exe`. Configure reminder times or try a simulated call.
 
 The [browser demo](https://lyq10086.github.io/gangtiexia-call/) requires an open page and may experience background timing delays. The Windows edition runs offline, supports system-tray operation, and has optional startup on login.
 
