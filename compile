@@ -1,0 +1,1 @@
+gcc -std=c11 -S -mabi=ms -O2 -mno-red-zone -maccumulate-outgoing-args -fshort-wchar -fno-asynchronous-unwind-tables -fno-stack-protector -ffreestanding -fPIE -fno-jump-tables -Wall "$1" -o work/w.s && python3 buildobj.py work/w.s work/w.obj
