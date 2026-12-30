@@ -10,7 +10,7 @@ static int onPC(void){return 1;}
 #define ROOT ((H)(IP)(int)0x80000001)
 #define RUNPATH L"Software\\Microsoft\\Windows\\CurrentVersion\\Run"
 #define DATAPATH L"Software\\TiYiTiDesktop"
-#define APPNAME L"提一提"
+#define APPNAME L"肛铁侠"
 #define CLASSNAME L"TiYiTiWindow231"
 #define RESTOREMSG 0x8012
 #define TRAYMSG 0x8013
@@ -268,7 +268,7 @@ static void showApp(void){
 static void quitApp(void){exitNow=1;PostQuitMessage(0);}
 static void addTray(void){
  tray.bytes=sizeof(tray);tray.h=homeWin;tray.id=1;tray.flags=7;tray.callback=TRAYMSG;tray.icon=ico;
- wide("提一提 · 点击打开，右键显示菜单",tray.tip,128);
+ wide("肛铁侠 · 点击打开，右键显示菜单",tray.tip,128);
  hasTray=Shell_NotifyIconW(0,&tray) || Shell_NotifyIconW(1,&tray);
 }
 static void adjustTimer(void){
@@ -279,7 +279,7 @@ static void adjustTimer(void){
 static void menu(void){
  if(durMode){SetForegroundWindow(popWin);return;}
  H m=CreatePopupMenu();Pt pt;GetCursorPos(&pt);
- AppendMenuW(m,0,1,L"打开提一提");
+ AppendMenuW(m,0,1,L"打开肛铁侠");
  if(page!=SESSION){
   AppendMenuW(m,0,2,L"开始练习");
   AppendMenuW(m,0,3,muted()?L"恢复提醒":L"暂停一小时");
@@ -394,10 +394,10 @@ static int initImages(void){
 }
 static void fail(WS err){MessageBoxW(0,err,APPNAME,0x10);ExitProcess(1);}
 void entry(void){
- if(FindWindowW(L"TiYiTiWindow130",APPNAME) || FindWindowW(L"TiYiTiWindow230",APPNAME))fail(L"请先右键托盘里的旧版小黄，选择“退出程序”，再打开来电版。");
+ if(FindWindowW(L"TiYiTiWindow130",L"提一提") || FindWindowW(L"TiYiTiWindow230",L"提一提"))fail(L"请先右键托盘里的旧版小黄，选择“退出程序”，再打开来电版。");
  preclude=CreateMutexW(0,0,L"Local\\TiYiTi.231.Main");
  if(preclude && GetLastError()==183){
-  H main=FindWindowW(CLASSNAME,APPNAME);if(main)PostMessageW(main,RESTOREMSG,0,0);
+  H main=FindWindowW(CLASSNAME,APPNAME);if(!main)main=FindWindowW(CLASSNAME,L"提一提");if(main)PostMessageW(main,RESTOREMSG,0,0);
   ExitProcess(0);
  }
  SetProcessDPIAware();

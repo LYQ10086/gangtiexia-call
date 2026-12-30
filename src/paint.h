@@ -135,7 +135,7 @@ void header(){
  rr(0,0,960,680,0,PAPER);
  edge(30,18,43,41,13,YELLOW);
  pic(4,32,19,39,39);rect(30,18,43,41,13,-1,INK,2);
- left(84,37,26,INK,1,"提一提");
+ left(84,37,26,INK,1,"肛铁侠");
  if(!p[PRIVATE]){line(180,29,180,47,0xc8c6bc,1);left(195,39,14,SOFT,0,"桌面提肛提醒器");}
  if(page==HOME || page==SESSION || page==FINISH)mini(SOUNDKEY,onPC()?744:862,38,(p[SOUND] || (page==HOME && p[RING]))?VOL:SILENT,1,(p[SOUND] || (page==HOME && p[RING]))?"关闭声音":"开启声音");
  if(page==HOME)textKey(TOSET,onPC()?585:697,38,112,CLOCK,"设置来电时间");

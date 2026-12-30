@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>提一提 2.1 · 来电版</title>
+<title>肛铁侠 2.1 · 来电版</title>
 <link rel="icon" href="img:4">
 <style>
 *{box-sizing:border-box}body{margin:0;display:grid;place-items:center;min-height:100dvh;background-color:#e8e6df;background-image:radial-gradient(#d4d1c6 1.1px,transparent 1.1px);background-size:17px 17px;font-family:"Microsoft YaHei UI",sans-serif;}
@@ -13,7 +13,7 @@ button{cursor:pointer;position:absolute;appearance:none;background:none;border:0
 #veil{background:rgba(31,29,35,.43);position:fixed;inset:0;place-items:center;z-index:2;display:grid}#veil[hidden]{display:none}
 @media(max-width:740px){#main{width:100vw;border-radius:0}}
 </style>
-<main><section aria-label="提一提" id=main><canvas width=1920 height=1360></canvas></section>
+<main><section aria-label="肛铁侠" id=main><canvas width=1920 height=1360></canvas></section>
 <div hidden id=veil><section aria-label="模拟来电" role=dialog aria-modal=true id=pop><canvas width=1012 height=288></canvas></section></div></main>
 <script>
 'use strict';
@@ -66,7 +66,7 @@ function nativePopup(on){
  if(on && cv.height!==h*2){cv.height=h*2;pop._key=null}
  if(pop.style){pop.style.aspectRatio='506 / '+h;pop.style.width=form?'min(506px,96vw,94dvh)':'min(506px,96vw)'}
  if(pop.setAttribute)pop.setAttribute('aria-label',form?'自定义时长':'来电');
- veil.hidden=!on;main.inert=!!on;document.title=form?'自定义时长':on?(p[PRIVATE]?'休息一下':'肛铁侠来电'):'提一提 2.1 · 来电版';}
+ veil.hidden=!on;main.inert=!!on;document.title=form?'自定义时长':on?(p[PRIVATE]?'休息一下':'肛铁侠来电'):'肛铁侠 2.1 · 来电版';}
 function color(c){return '#'+c.toString(16).padStart(6,'0')}
 function draw(bg,fg,width){if(bg>=0){ctx.fillStyle=color(bg);ctx.fill()}if(fg>=0&&width){ctx.strokeStyle=color(fg);ctx.lineWidth=width;ctx.stroke()}}
 function rect(x,y,w,h,r,b,f,k){ctx.beginPath();ctx.roundRect(x,y,w,h,r);draw(b,f,k)}
